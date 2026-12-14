@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com/?lines=Oi!+Sou+Melinda.;&font=Fira%20Code&center=true&width=380&height=50&color=f75c7e&duration=4000&pause=1000" alt="Example Usage - README Typing SVG">
 </p> 
 
-Estudante de Sistemas para Internet, atualmente no segundo período da graduação, estudando Java, Lógica de Programação e CSS. Sou uma pessoa curiosa e inquieta, por isso estou sempre em busca de novos aprendizados. Atualmente, exploro o universo da tecnologia e desenvolvo novas habilidades na área de programação.
+Estudante de Sistemas para Internet, atualmente no segundo período da graduação. Sou uma pessoa curiosa e inquieta, por isso estou sempre em busca de novos aprendizados. Atualmente, exploro o universo da tecnologia e desenvolvo novas habilidades na área de programação.
 
 ##
 Linguagens e Tecnologias
